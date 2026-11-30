@@ -5,7 +5,7 @@
       "platform": "codeforces",
       "handle": "NiklasPlugin",
       "profileUrl": "https://codeforces.com/profile/NiklasPlugin",
-      "observedAt": "2026-11-29T11:56:14.566Z",
+      "observedAt": "2026-11-30T13:40:00.017Z",
       "metrics": {
         "rating": 2403,
         "maxRating": 2403,
@@ -40,19 +40,19 @@
       "platform": "leetcode",
       "handle": "NicklasPL",
       "profileUrl": "https://leetcode.com/u/NicklasPL/",
-      "observedAt": "2026-11-29T11:56:16.119Z",
+      "observedAt": "2026-11-30T13:40:01.341Z",
       "metrics": {
-        "solved": 1267,
+        "solved": 1270,
         "easy": 724,
-        "medium": 402,
-        "hard": 141
+        "medium": 403,
+        "hard": 143
       }
     },
     "github-koljapl": {
       "platform": "github",
       "handle": "koljaPl",
       "profileUrl": "https://github.com/koljaPl",
-      "observedAt": "2026-11-29T11:56:17.651Z",
+      "observedAt": "2026-11-30T13:40:02.735Z",
       "metrics": {
         "followers": 4,
         "repositories": 36,
