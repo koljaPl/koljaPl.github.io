@@ -302,17 +302,17 @@
       }
     },
     "koljaPl/koljaPl.github.io": {
-      "revision": "899680c2ad2a69e291ac15da9a029b3d4d871151",
+      "revision": "fc198905e764d73f4b67611ffbaddcf2cadee2a7",
       "defaultBranch": "main",
       "counter": "cloc 2.10",
       "commits": {
-        "value": 84,
-        "observedAt": "2026-12-05T11:57:09.758Z",
+        "value": 85,
+        "observedAt": "2026-12-06T11:54:10.099Z",
         "scope": "All commits reachable from this default-branch revision, including merges and all authors."
       },
       "code": {
         "value": 26302,
-        "observedAt": "2026-12-05T11:57:09.758Z",
+        "observedAt": "2026-12-06T11:54:10.099Z",
         "scope": "Physical source lines counted in each physical file, including native Astro components, tests, examples and parsed notebook code cells; excluding blanks, comments, dependencies, generated files, documentation and notebook outputs."
       }
     },
@@ -332,17 +332,17 @@
       }
     },
     "koljaPl/ml-problems": {
-      "revision": "0511082f6c7a25912cb8c2b980f3f8b9f61fb7b0",
+      "revision": "6c0c8fe016f7e4467198621d1f99bc6e9214a45f",
       "defaultBranch": "main",
       "counter": "cloc 2.10",
       "commits": {
-        "value": 86,
-        "observedAt": "2026-12-04T04:16:57.936Z",
+        "value": 87,
+        "observedAt": "2026-12-06T11:54:11.296Z",
         "scope": "All commits reachable from this default-branch revision, including merges and all authors."
       },
       "code": {
-        "value": 5257,
-        "observedAt": "2026-12-04T04:16:57.936Z",
+        "value": 5337,
+        "observedAt": "2026-12-06T11:54:11.296Z",
         "scope": "Physical source lines counted in each physical file, including native Astro components, tests, examples and parsed notebook code cells; excluding blanks, comments, dependencies, generated files, documentation and notebook outputs."
       }
     },
@@ -517,12 +517,12 @@
       "counter": "cloc 2.10",
       "commits": {
         "value": 0,
-        "observedAt": "2026-12-05T11:57:10.398Z",
+        "observedAt": "2026-12-06T11:54:11.465Z",
         "scope": "Empty public repository; no branch commits."
       },
       "code": {
         "value": 0,
-        "observedAt": "2026-12-05T11:57:10.398Z",
+        "observedAt": "2026-12-06T11:54:11.465Z",
         "scope": "Empty public repository; no source files."
       }
     },
@@ -545,17 +545,17 @@
   "accounts": {
     "github-koljapl": {
       "monthlyCommits": {
-        "value": 28,
-        "observedAt": "2026-12-05T11:57:12.926Z",
+        "value": 25,
+        "observedAt": "2026-12-06T11:54:13.943Z",
         "scope": "Commits attributed by GitHub to koljaPl in the preceding 30 days, across owned public non-fork default branches; commit date is the committer date."
       },
       "code": {
-        "value": 173293,
-        "observedAt": "2026-12-05T11:57:12.926Z",
+        "value": 173373,
+        "observedAt": "2026-12-06T11:54:13.943Z",
         "scope": "Owned public non-fork repositories, default branches; all authors' repository source, not individually authored lines."
       },
-      "windowStart": "2026-11-05T11:57:12.926Z",
-      "windowEnd": "2026-12-05T11:57:12.926Z",
+      "windowStart": "2026-11-06T11:54:13.943Z",
+      "windowEnd": "2026-12-06T11:54:13.943Z",
       "repositories": [
         "koljaPl/2-squares-collapse",
         "koljaPl/AI-Document-Intake-Automation",
@@ -615,9 +615,9 @@
         "koljaPl/FastAPI-Task-Management-API": "fd56073fa8b0372e0a779f0a250de196d20688a5",
         "koljaPl/gis": "4b1fde96de08943e2ab4e60a5ff65089248e9b87",
         "koljaPl/koljaPl": "03a7606bddff284f690e83b391f3d82375b80760",
-        "koljaPl/koljaPl.github.io": "899680c2ad2a69e291ac15da9a029b3d4d871151",
+        "koljaPl/koljaPl.github.io": "fc198905e764d73f4b67611ffbaddcf2cadee2a7",
         "koljaPl/kounty": "358a02331b4d192b06d33e29f77e4ec498bf6fe9",
-        "koljaPl/ml-problems": "0511082f6c7a25912cb8c2b980f3f8b9f61fb7b0",
+        "koljaPl/ml-problems": "6c0c8fe016f7e4467198621d1f99bc6e9214a45f",
         "koljaPl/mod": null,
         "koljaPl/my-cool-website": "e1ceabeb66fc2602905b479303a8df5d397a30d3",
         "koljaPl/My-WEBSite": "024bf896c9abfd08cfe8d68c253ec49482828f81",
