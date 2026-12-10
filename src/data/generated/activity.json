@@ -6,14 +6,10 @@
       "handle": "NicklasPL",
       "source": "https://leetcode.com/u/NicklasPL/",
       "metric": "submissions",
-      "observedAt": "2026-12-09T17:04:59.583Z",
-      "start": "2025-12-10",
-      "end": "2026-12-09",
+      "observedAt": "2026-12-10T18:10:17.196Z",
+      "start": "2025-12-11",
+      "end": "2026-12-10",
       "days": [
-        {
-          "date": "2025-12-10",
-          "count": 7
-        },
         {
           "date": "2025-12-11",
           "count": 5
@@ -1469,6 +1465,10 @@
         {
           "date": "2026-12-09",
           "count": 1
+        },
+        {
+          "date": "2026-12-10",
+          "count": 1
         }
       ]
     },
@@ -1477,14 +1477,10 @@
       "handle": "koljaPl",
       "source": "https://github.com/koljaPl",
       "metric": "contributions",
-      "observedAt": "2026-12-09T17:04:59.583Z",
-      "start": "2025-12-10",
-      "end": "2026-12-09",
+      "observedAt": "2026-12-10T18:10:17.196Z",
+      "start": "2025-12-11",
+      "end": "2026-12-10",
       "days": [
-        {
-          "date": "2025-12-10",
-          "count": 0
-        },
         {
           "date": "2025-12-11",
           "count": 2
@@ -2940,6 +2936,10 @@
         {
           "date": "2026-12-09",
           "count": 2
+        },
+        {
+          "date": "2026-12-10",
+          "count": 0
         }
       ]
     }
