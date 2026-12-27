@@ -302,17 +302,17 @@
       }
     },
     "koljaPl/koljaPl.github.io": {
-      "revision": "500e85cb62789e0f9a529837d4d5b524a290fb69",
+      "revision": "87535471c940f9dc815e3d9afeb49043c7307742",
       "defaultBranch": "main",
       "counter": "cloc 2.10",
       "commits": {
-        "value": 107,
-        "observedAt": "2026-12-26T09:58:06.511Z",
+        "value": 108,
+        "observedAt": "2026-12-27T10:16:28.270Z",
         "scope": "All commits reachable from this default-branch revision, including merges and all authors."
       },
       "code": {
         "value": 26302,
-        "observedAt": "2026-12-26T09:58:06.511Z",
+        "observedAt": "2026-12-27T10:16:28.270Z",
         "scope": "Physical source lines counted in each physical file, including native Astro components, tests, examples and parsed notebook code cells; excluding blanks, comments, dependencies, generated files, documentation and notebook outputs."
       }
     },
@@ -517,12 +517,12 @@
       "counter": "cloc 2.10",
       "commits": {
         "value": 0,
-        "observedAt": "2026-12-26T09:58:06.799Z",
+        "observedAt": "2026-12-27T10:16:28.569Z",
         "scope": "Empty public repository; no branch commits."
       },
       "code": {
         "value": 0,
-        "observedAt": "2026-12-26T09:58:06.799Z",
+        "observedAt": "2026-12-27T10:16:28.569Z",
         "scope": "Empty public repository; no source files."
       }
     },
@@ -545,17 +545,17 @@
   "accounts": {
     "github-koljapl": {
       "monthlyCommits": {
-        "value": 21,
-        "observedAt": "2026-12-26T09:58:07.975Z",
+        "value": 19,
+        "observedAt": "2026-12-27T10:16:29.812Z",
         "scope": "Commits attributed by GitHub to koljaPl in the preceding 30 days, across owned public non-fork default branches; commit date is the committer date."
       },
       "code": {
         "value": 173938,
-        "observedAt": "2026-12-26T09:58:07.975Z",
+        "observedAt": "2026-12-27T10:16:29.812Z",
         "scope": "Owned public non-fork repositories, default branches; all authors' repository source, not individually authored lines."
       },
-      "windowStart": "2026-11-26T09:58:07.975Z",
-      "windowEnd": "2026-12-26T09:58:07.975Z",
+      "windowStart": "2026-11-27T10:16:29.812Z",
+      "windowEnd": "2026-12-27T10:16:29.812Z",
       "repositories": [
         "koljaPl/2-squares-collapse",
         "koljaPl/AI-Document-Intake-Automation",
@@ -615,7 +615,7 @@
         "koljaPl/FastAPI-Task-Management-API": "fd56073fa8b0372e0a779f0a250de196d20688a5",
         "koljaPl/gis": "4b1fde96de08943e2ab4e60a5ff65089248e9b87",
         "koljaPl/koljaPl": "5c66fa844fb07792f4bb3bfb224882d18c131840",
-        "koljaPl/koljaPl.github.io": "500e85cb62789e0f9a529837d4d5b524a290fb69",
+        "koljaPl/koljaPl.github.io": "87535471c940f9dc815e3d9afeb49043c7307742",
         "koljaPl/kounty": "358a02331b4d192b06d33e29f77e4ec498bf6fe9",
         "koljaPl/ml-problems": "01827c9bd3480e211ec97aa3a7b3306a3f5955db",
         "koljaPl/mod": null,
